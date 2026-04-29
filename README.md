@@ -35,8 +35,6 @@ Developer Productivity MVP/
   frontend/
     components/
       Dashboard.jsx
-      DeveloperSelector.jsx
-      MetricsCard.jsx
     src/
       main.jsx
       styles.css
@@ -134,7 +132,6 @@ Frontend runs on Vite default URL (typically `http://localhost:5173`).
 
 ## Limitations
 
-- Static JSON data; no persistent database.
 - Rules are threshold-based, not ML-driven.
 - No historical trend charting across many months.
 - No team-level or manager-level view in this MVP.
